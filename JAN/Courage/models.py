@@ -13,7 +13,7 @@ class User(models.Model):
     grade_level = models.IntegerField()
     skill_level = models.IntegerField()
 
-    guardians_number = models.CharField(max_length=20)
-
+    guardians_number = models.CharField(max_length=2)
+    guardians_name = models.CharField(max_length=14)
     def __str__(self):
         return self.first_name
